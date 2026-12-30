@@ -1,0 +1,19 @@
+[
+ {"id":"L01","zh":"Claude Code 在改接口，Codex 在跑测试，Cursor 在调页面。","en":"Claude Code edits the API. Codex runs the tests. Cursor tunes the UI."},
+ {"id":"L02","zh":"智能体越来越多，你却越来越忙。","en":"More agents, and you're only getting busier."},
+ {"id":"L03","zh":"在窗口之间来回切，同样的背景，讲了一遍又一遍。","en":"Jumping between windows, explaining the same context again and again."},
+ {"id":"L04","zh":"如果，它们能像一支团队那样工作呢？","en":"What if they could work like a team?"},
+ {"id":"L05","zh":"这就是 Multica。人和智能体，在同一个工作区里协作。","en":"This is Multica. People and agents, in one shared workspace."},
+ {"id":"L06","zh":"写下一个任务，像派给同事一样，派给智能体。","en":"Write an issue. Assign it to an agent, just like a colleague."},
+ {"id":"L07","zh":"它自己接手，在你连接的电脑上开工。每一步操作，都有记录可查。","en":"It picks the work up and runs on a computer you connect. Every step is logged."},
+ {"id":"L08","zh":"做完，结果回到同一个任务里，等你验收。","en":"When it's done, the result lands on the same issue for your review."},
+ {"id":"L09","zh":"上不上线，你说了算。","en":"You decide what ships."},
+ {"id":"L10","zh":"任务大了，交给小队，由队长分工。","en":"Bigger job? Hand it to a squad. The leader splits the work."},
+ {"id":"L11","zh":"好用的方法，存成 Skill，整个团队都能复用。","en":"Save what works as a skill the whole team can reuse."},
+ {"id":"L12","zh":"重复的工作，设成自动化，到点就跑。","en":"Put repeat work on autopilot. It runs on schedule."},
+ {"id":"L13","zh":"三十一种编程工具，随你接入。整套系统，也能部署在自己的服务器上。","en":"Connect any of 31 coding tools. Self-host the whole system on your own servers."},
+ {"id":"L14","zh":"那它和 Claude Code、Codex，有什么不同？","en":"So how is it different from Claude Code or Codex?"},
+ {"id":"L15","zh":"它们，是干活的智能体。Multica，是大家一起干活的地方。","en":"They are the agents that do the work. Multica is where everyone works together."},
+ {"id":"L16","zh":"不是替代，而是把不同厂商的智能体，和你的队友，放到同一块看板上。","en":"It doesn't replace them. It puts agents from different vendors and your teammates on one board."},
+ {"id":"L17","zh":"Multica。让人和智能体，作为一支团队交付。","en":"Multica. Where people and agents ship as one team."}
+]

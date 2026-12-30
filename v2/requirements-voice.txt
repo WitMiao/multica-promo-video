@@ -1,0 +1,5 @@
+# Only for re-recording the narration (Apple Silicon; downloads the models on first run)
+-r requirements.txt
+mlx==0.33.0
+mlx-audio==0.6.13
+librosa==1.0.1

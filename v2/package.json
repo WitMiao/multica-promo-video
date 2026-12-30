@@ -1,0 +1,19 @@
+{
+  "name": "multica-promo-video-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "zsh setup.sh",
+    "still": "node src/render.mjs stills 1920 1080 16 out/stills",
+    "clip": "mkdir -p out && node src/render.mjs seq 1920 1080 8 out/clip.mkv",
+    "sound": ".venv/bin/python audio/score_music.py",
+    "build": "zsh build.sh 3840 2160 32 render4k 2 && zsh finish.sh"
+  },
+  "dependencies": {
+    "playwright-core": "1.64.0"
+  }
+}
